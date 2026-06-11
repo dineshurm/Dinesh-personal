@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+backend/.wwebjs_auth/
+backend/.wwebjs_cache/
+backend/config.json
+backend/forward_log.json
+.env
